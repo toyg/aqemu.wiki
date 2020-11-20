@@ -14,5 +14,7 @@ export PKG_CONFIG_PATH="/usr/local/opt/qt/lib/pkgconfig:/usr/local/opt/jpeg-turb
 
 cmake -DDEBUG=on .
 make
+# now run
+./aqemu
 ```
 
