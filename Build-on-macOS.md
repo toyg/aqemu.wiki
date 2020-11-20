@@ -1,6 +1,6 @@
 Note: you must use the `macos_build` branch at the moment.
 
-Aqemu requires [DBus](DBus setup instructions). See [separate install instructions](DBus setup instructions) for that.
+Aqemu requires [[DBus|DBus setup instructions]]. See [[separate install instructions|DBus setup instructions]] for that.
 
 To compile from source, using homebrew:
 
