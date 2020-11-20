@@ -18,3 +18,4 @@ make
 ./aqemu
 ```
 
+See [[Run on macOS]] for instructions on how to run an actual vm
