@@ -2,7 +2,7 @@ Note: you must use the `macos_build` branch at the moment.
 
 Aqemu requires [[DBus|DBus setup instructions]]. See [[separate install instructions|DBus setup instructions]] for that.
 
-To compile from source, using homebrew:
+To compile Aqemu from source on macOS, using homebrew, execute the following in a terminal:
 
 ```bash
 brew install qt5 meson ninja libvncserver dbus   # configure and launch dbus before proceeding 
